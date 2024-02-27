@@ -58,6 +58,6 @@ The related source file is located in `components/export_table/ExportTable.vue`.
 
 Here you can choose whether you want a JSON or CSV file, you may also choose to copy the data to the clipboard. Currently as of `v0.6.0` you need to add a new `case:` to add you own preferred output format, eg. SQL. It is planned to make an easy to use interface for adding custom output formats.
 
-The related source file is located in components/export_table/ExportTableButton.vue
+The related source file is located in `components/export_table/ExportTableButton.vue`
 
 
