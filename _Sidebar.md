@@ -1,4 +1,5 @@
 # Sidebar
+Wiki written by Dino Kupinic
 
 ## Interesting Topics
 * [Usage](https://github.com/Dino-Kupinic/UntisPlanner/wiki/Usage)
